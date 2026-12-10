@@ -1,5 +1,5 @@
 {% set name = "amazon-braket-schemas" %}
-{% set version = "1.33.1" %}
+{% set version = "1.33.2" %}
 {% set python_min = "3.11" %}
 
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 92d4f579da181d1b915e359836e8a2c984492044e38881a455c553f5e13eac20
+  sha256: d912433693bc522f738fce21370579eeb36e3a4d54e5d998422e6beea1032e34
 
 build:
   number: 0
